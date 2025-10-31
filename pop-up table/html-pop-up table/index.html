@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap">
+      
+      
+        <link rel="stylesheet" href="style.css">
+
+
+
+    <title>pagination</title>
+</head>
+<body>
+    <div class="pagination-container">
+        <h1>TABLE RESERVATION</h1>    
+
+        <div id = 'pagination'></div> 
+
+        
+
+         <div class = 'pagination-controls'>
+
+           <label for = 'itemsPerPage'> </label>    
+                   <select id = 'itemsPerPage'>
+                <option value = '5'>5</option>
+                <option value = '10'>10</option>
+                <option value = '15'>15</option>
+                <option value = '15'>20</option>
+                
+                
+                
+            </select>
+                
+            
+        </div>
+
+        
+        <ul id = 'list'></ul>
+
+          <!-- Overlay & Popup Form -->
+          <div id="overlay"></div>
+
+          <div id="userForm">
+            <h3>User Contact Form</h3>
+            <form>
+              <label for="formName">Name:</label>
+              <input type="text" id="formName" readonly>
+        
+              <label for="formDate">Date:</label>
+              <input type="date" id="formDate">
+        
+              <label for="formContact">Contact Number:</label>
+              <input type="tel" id="formContact">
+
+              <label for="formEmail">Email:</label>
+              <input type="email" id="formEmail" readonly>
+        
+              <button type="button" id="closeBtn">Close</button>
+            </form>
+          </div>
+    </div>
+    
+
+
+ <script src = 'script.js'></script>
+
+    
+    
+</body>
+</html>

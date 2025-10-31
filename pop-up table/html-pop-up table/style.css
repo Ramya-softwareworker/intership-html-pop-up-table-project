@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: white;
+    
+}
+
+.pagination-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination-controls {
+    margin-bottom: 80px;
+}
+
+.pagination-controls label {
+    margin-top: 10px;
+}
+
+select {
+    outline: 1;
+    border: 1;
+    padding: 10px;
+    box-shadow: 2px 2px 10px rgba(14, 15, 13, 0.2);
+    position: absolute;
+    top: 120px;
+    right: 150px;
+    color: rgb(10, 7, 7);
+}
+
+.pagination-container ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    list-style-type: none;
+    padding: 0;
+}
+.pagination-container ul li{
+    width: 250px;
+    height: 70px;
+    margin-bottom: 10px;
+    color: white;
+    background-color: rgb(77, 4, 145);
+    box-shadow: 5px 5px 10px rgba(39, 38, 38, 0.5);
+    text-align: center;
+    padding: 50px 0;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.pagination {
+    width: 20px;
+    text-align: center;
+    display: inline-table;
+    padding: 8px 8px;
+    margin-right: 10px;
+    background-color: #059943;
+    border-radius: 4px;
+    cursor: pointer;
+    
+    
+
+}
+
+.pagination-active {
+    background-color: darkblue;
+    color: white;
+}
+
+.pagination-container ul li.fade-in {
+    opacity: 1;
+    transform: scale(1);
+}
+
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 999;
+  }
+
+  /* Form popup */
+  #userForm {
+    display: none;
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    background: #fff;
+    padding: 20px;
+    border: 2px solid #007BFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    width: 300px;
+  }
+
+  #userForm label {
+    display: block;
+    margin-top: 10px;
+  }
+
+  #userForm input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+  }
+
+  #closeBtn {
+    margin-top: 15px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100%;
+  }
+
+  #closeBtn:hover {
+    background-color: #0056b3;
+  }
